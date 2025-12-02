@@ -1,0 +1,2 @@
+class PayoutProcessingError(Exception):
+    pass
