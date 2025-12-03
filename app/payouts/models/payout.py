@@ -45,6 +45,7 @@ class Payout(TimeStampedModel):
     class Meta:
         verbose_name = _("Payout")
         verbose_name_plural = _("Payouts")
+        ordering = ["-pk"]
 
     def __str__(self) -> str:
         return f"{self.id}: {self.amount} {self.currency}"
